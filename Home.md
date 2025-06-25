@@ -34,8 +34,10 @@ The **Min**/**Max** points in the image viewer can also be dragged to adjust the
 
 The **Grade** section allows for some further tweaks to be made to the inversion to further refine it
 
-## **Copy/Paste**
-The settings can be copied (Cmd/Ctrl+C), and pasted across one or more images to view the analysis across more of the roll. Other images can be analyzed as well, and their settings copied and pasted across further images.
+## **Copy/Paste/Sync**
+Image settings can be copied (Cmd/Ctrl+C), and pasted across one or more images to view the analysis across more of the roll. Other images can be analyzed as well, and their settings copied and pasted across further images.
+
+Settings can be synced across an entire roll using the menu option **Roll->Sync Roll**
 
 It's often the case that a few images need to be analyzed to find a single global inversion that works across all images.
 
@@ -59,5 +61,7 @@ Once there are image(s) that are considered *done*, they can be exported with **
 There are several basic file formats available for export, as well as a couple of options for each file format.
 
 The same colorspace options are available in the export window as in the import window. This allows the images to be saved out in other colorspaces for further processing.
+
+The option to bake in any crops and rotations is enabled by default. There is also the ability to bake in a border on exported images.
 
 Files are exported with the same name as the source file. All metadata fields, as well as the inverstion settings are packed into the "Image Description" of the resulting file.

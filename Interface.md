@@ -21,12 +21,11 @@ A popup with the opportunity to adjust based on Hue/Sat/Value is available by cl
 
 #### **Top Bar**
 <!--  Top bar Image -->
-**Rotate Left** and **Rotate Right** will change the orientation of the image. The orientation is saved in the metadata of the XMP, and any exported images.
+**Rotate Left** and **Rotate Right** will change the orientation of the image. **Flip Vertical** and **Flip Horizontal** will flip/mirror the image. The orientation is saved in the metadata of the XMP, and any exported images.
 
-**Toggle Selection** will toggle the base color selection region in the image viewer.
-
-**Refresh Image** will trigger a re-render of the current image. Use this if there are any rendering artifacts or issues with the display of the current image
-
+**Show Crop** will display the crop box on the image viewer. Rotation can be adjusted.
+**Apply Crop** will apply the current crop settings to the image.
+***Note: When crop is enabled, the analysis region and min/max points will not be visible.***
 
 #### **Analysis**
 ![analysis](images/Analysis_Section.png)
@@ -52,13 +51,16 @@ At times it may be necessary to play with various settings to achieve a neutral 
 After adjusting the analyzed black point and white point, there are basic grading tools to further adjust the image.
 
 **Temperature** and **Tint** adjust the white balance of the images
+
+**Saturation** will adjust the overall saturation of the image.
+
 **Black Point** and **White Point** function in the same way as the analyzed black point and white point. They are there for further customization if desired.
 
 **Lift** **Gamma** and **Gain** function as they would in a standard color corrector, adjusting the shadows, midtones, and highlights respectively.
 
-**Offset** globally shifts the image values up or down
+**Offset** globally shifts the image values up or down, much like printer lights.
 
-**Multiply** applies a multiplacation factor against the image.
+**Multiply** applies a multiplication factor against the image.
 
 
 #### **Status**
