@@ -30,24 +30,24 @@ A Custom OCIO configuration can be imported for expanding the available colorspa
 There are a couple of additional prefrence items that can be manually adjusted if needed/desired by making modifications to the preferences file.
 
 The preferences file can be found at the following locations:
-macOS: ~/Library/Preferences/Filmvert/fv_pref.json
-Windows: C:\ProgramData\Filmvert\fv_pref.json
-Linux: /.local/Filmvert/fv_pref.json
+- macOS: ~/Library/Preferences/Filmvert/fv_pref.json
+- Windows: C:\ProgramData\Filmvert\fv_pref.json
+- Linux: /.local/Filmvert/fv_pref.json
 
 The following additional options are available:
 - proxyRes:
--- Valid values: 0.01 - 0.99
--- Default: 0.35
--- Description: Specifies the scale of the 'proxy' image buffer. This image buffer is the only image buffer kept when rolls are unloaded. This buffer is kept such that the UI will still display an image while a roll is re-loading. This buffer is also the source of the images for the Contact Sheets. Increasing this will utilize more video memory, and will result in a higher resolution contact sheet.
+    - Valid values: 0.01 - 0.99
+    - Default: 0.35
+    - Description: Specifies the scale of the 'proxy' image buffer. This image buffer is the only image buffer kept when rolls are unloaded. This buffer is kept such that the UI will still display an image while a roll is re-loading. This buffer is also the source of the images for the Contact Sheets. Increasing this will utilize more video memory, and will result in a higher resolution contact sheet.
 - renderTimeout:
--- Valid values: 1 - inf
--- Default: 90000
--- Description: This is the time in milliseconds that an export will wait for the GPU to render the image before giving up and continuing onto the next image. It is not recommended to change this setting.
+    - Valid values: 1 - inf
+    - Default: 90000
+    - Description: This is the time in milliseconds that an export will wait for the GPU to render the image before giving up and continuing onto the next image. It is not recommended to change this setting.
 - viewerSetting:
--- Valid values: 0 & 1
--- Default: 0
--- Description: Specifies the interpolation of the image viewer. 0 for Linear, 1 for Nearest. Linear will interpolate pixels as the image is zoomed in, Nearest will display individual pixels as they are. Good for viewing individual pixels.
+    - Valid values: 0 & 1
+    - Default: 0
+    - Description: Specifies the interpolation of the image viewer. 0 for Linear, 1 for Nearest. Linear will interpolate pixels as the image is zoomed in, Nearest will display individual pixels as they are. Good for viewing individual pixels.
 - contactSheetBorder:
--- Valid values: 0.0 - 1.0
--- Default: 0.02
--- Description: Speficies the spacing/size of the borders surrounding each image in the contact sheet. A value of 0 will have the images sitting against each other.
+    - Valid values: 0.0 - 1.0
+    - Default: 0.02
+    - Description: Speficies the spacing/size of the borders surrounding each image in the contact sheet. A value of 0 will have the images sitting against each other.
